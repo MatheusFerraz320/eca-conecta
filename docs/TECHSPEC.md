@@ -7,7 +7,6 @@ Frontend:
 * Next.js 15
 * TypeScript
 * TailwindCSS
-* Shadcn UI
 
 Backend:
 
