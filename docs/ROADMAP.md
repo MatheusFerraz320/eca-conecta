@@ -2,64 +2,40 @@
 
 ## Phase 1
 
-Project setup
+Project setup ✅
 
-Tasks:
-
-* Create Next.js project
-* Configure TypeScript
-* Configure Tailwind
-* Configure Prisma
-* Configure PostgreSQL
+* Create Next.js project ✅
+* Configure TypeScript ✅
+* Configure Tailwind ✅
 
 ---
 
 ## Phase 2
 
-Database
+Public Pages ✅
 
-Tasks:
-
-* Create Prisma schema
-* Create migrations
-* Seed sample data
+* Home page ✅
+* ECA rights page ✅
+* Events page ✅
+* Contact page ✅
+* Quiz page ✅
 
 ---
 
 ## Phase 3
 
-Public Pages
+Data & Features
 
-Tasks:
-
-* Home page
-* ECA page
-* Events page
-* Contact page
-* Quiz page
+* Connect to data source (API / CMS / Database)
+* Sample seed data
 
 ---
 
 ## Phase 4
 
-Admin Area
-
-Tasks:
-
-* Login
-* Dashboard
-* Event CRUD
-* Article CRUD
-
----
-
-## Phase 5
-
 Polish
 
-Tasks:
-
-* Responsive design
+* Responsive design review
 * Accessibility review
 * SEO optimization
 * Deployment
