@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import { Container } from '@/components/ui/container';
+import { Badge } from '@/components/ui/badge';
 import { articles } from '@/lib/data/articles';
 
 interface Props {
@@ -19,14 +21,16 @@ export default async function ArticleDetailPage({ params }: Props) {
   if (!article) notFound();
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-12">
-      <span className="inline-block rounded-full bg-blue-100 px-3 py-1 text-xs font-medium text-blue-700">
-        {article.category}
-      </span>
-      <h1 className="mt-3 text-3xl font-bold text-gray-900">{article.title}</h1>
-      <div className="mt-6 text-gray-700 leading-relaxed whitespace-pre-line">
-        {article.content}
-      </div>
-    </div>
+    <Container className="py-12 md:py-16">
+      <article className="mx-auto max-w-3xl">
+        <Badge variant="primary">{article.category}</Badge>
+        <h1 className="mt-4 text-3xl font-bold tracking-tight text-slate-900">
+          {article.title}
+        </h1>
+        <div className="mt-8 leading-relaxed text-slate-700 whitespace-pre-line">
+          {article.content}
+        </div>
+      </article>
+    </Container>
   );
 }
